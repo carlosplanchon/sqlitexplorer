@@ -12,7 +12,7 @@ from collections.abc import Callable, Iterator, Sequence
 from contextlib import contextmanager
 from dataclasses import dataclass
 from datetime import datetime
-from enum import Enum
+from enum import StrEnum
 from itertools import islice
 from typing import NamedTuple
 
@@ -51,7 +51,7 @@ _CHUNK = 65536
 _PILE = 8
 
 
-class ChartKind(str, Enum):
+class ChartKind(StrEnum):
     LINE = "line"
     SCATTER = "scatter"
     HIST = "hist"

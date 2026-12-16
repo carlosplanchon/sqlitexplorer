@@ -21,7 +21,7 @@ import sys
 import textwrap
 from collections.abc import Sequence
 from dataclasses import dataclass
-from enum import Enum
+from enum import StrEnum
 from typing import TextIO
 
 import outfancy.table
@@ -60,7 +60,7 @@ _LEADING_ZERO = re.compile(r"^[+-]?0[0-9]")
 _INT64 = range(-(2**63), 2**63)
 
 
-class OutputFormat(str, Enum):
+class OutputFormat(StrEnum):
     TABLE = "table"
     CSV = "csv"
     TSV = "tsv"
